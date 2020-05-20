@@ -1,8 +1,8 @@
 Disponibilidad:
 
-![](https://github.com/ARSW-Team-2020/Draw-It/blob/master/img/Wiki/Disponibilidad-1.PNG)
+![](https://github.com/ARSW-Team-2020/Draw-It/blob/master/img/Wiki/Disponibilidad-3.PNG)
 
-![](https://github.com/ARSW-Team-2020/Draw-It/blob/master/img/Wiki/Disponibilidad-2.PNG)
+![](https://github.com/ARSW-Team-2020/Draw-It/blob/master/img/Wiki/Disponibilidad-4.PNG)
 
 Escalabilidad:
 
